@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Digital Gate Pass</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="form-container">
+
+<h1 class="page-title">
+
+🎫 Digital Gate Pass
+
+</h1>
+
+<label>
+
+Student Name
+
+</label>
+
+<input id="name">
+
+<label>
+
+Room Number
+
+</label>
+
+<input id="room">
+
+<button onclick="generatePass()">
+
+Generate Pass
+
+</button>
+
+<div
+id="pass"
+style="display:none">
+
+<div class="report-card">
+
+<h2 id="student"></h2>
+
+<h3 id="roomno"></h3>
+
+<img
+src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=PASS"
+
+style="
+width:180px;
+margin:20px auto;
+display:block;
+">
+
+<p>
+
+Gate Pass Generated ✅
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function generatePass(){
+
+let n=
+document.getElementById("name").value;
+
+let r=
+document.getElementById("room").value;
+
+document.getElementById(
+"student"
+).innerHTML=
+"Student : "+n;
+
+document.getElementById(
+"roomno"
+).innerHTML=
+"Room : "+r;
+
+document.getElementById(
+"pass"
+).style.display=
+"block";
+
+}
+
+</script>
+
+</body>
+
+</html>

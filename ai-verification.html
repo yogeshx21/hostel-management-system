@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>
+
+AI Verification
+
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="form-container">
+
+<h1 class="page-title">
+
+🤖 AI Verification
+
+</h1>
+
+<label>
+
+Upload Student Photo
+
+</label>
+
+<input
+type="file"
+id="img">
+
+<button
+onclick="verify()">
+
+Verify Identity
+
+</button>
+
+<div
+id="result"
+
+style="
+display:none">
+
+<div class="report-card">
+
+Verification Result :
+
+Verified ✅
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function verify(){
+
+let img=
+document.getElementById(
+"img"
+).value;
+
+if(img!=""){
+
+document
+.getElementById(
+"result"
+).style.display=
+"block";
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>

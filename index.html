@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Hostel Management System</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+🏠 Hostel Management System
+
+</div>
+
+<nav>
+
+<a href="student-registration.html">
+Register
+</a>
+
+<a href="student-dashboard.html">
+Dashboard
+</a>
+
+<a href="admin-dashboard.html">
+Admin
+</a>
+
+</nav>
+
+<!-- SEARCH -->
+
+<div class="search-box">
+
+<input
+
+type="text"
+
+id="search"
+
+placeholder="Search pages..."
+
+onkeyup="searchPage()"
+
+>
+
+<div id="suggestions">
+
+</div>
+
+</div>
+
+</header>
+
+<section class="hero-banner">
+
+<div class="overlay">
+
+<h1>
+
+Welcome To SUNRISE GIRLS & BOYS HOSTELS
+
+</h1>
+
+<p>
+
+Transforming hostel Management with smart automation,
+digital services, real-time monitoring and AI-powered insights
+
+</p>
+
+<a
+
+href="student-dashboard.html"
+
+class="hero-btn"
+
+>
+
+Explore Dashboard →
+
+</a>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat-box">
+
+<h2>500+</h2>
+
+<p>Students</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2>150</h2>
+
+<p>Rooms</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2>25</h2>
+
+<p>Complaints Solved</p>
+
+</div>
+
+<div class="stat-box">
+
+<h2>92%</h2>
+
+<p>Occupancy</p>
+
+</div>
+
+</section>
+
+<h2 class="section-title">
+
+Hostel Services
+
+</h2>
+
+<section class="cards">
+
+<div class="card">
+
+<a href="student-registration.html">
+
+📝 Student Registration
+
+</a>
+
+</div>
+
+<div class="card">
+
+<a href="student-dashboard.html">
+
+👨‍🎓 Student Dashboard
+
+</a>
+
+</div>
+
+<div class="card">
+
+<a href="room-allocation.html">
+
+🏠 Room Allocation
+
+</a>
+
+</div>
+
+<div class="card">
+
+<a href="fee-management.html">
+
+💰 Fee Management
+
+</a>
+
+</div>
+
+<div class="card">
+
+<a href="complaints.html">
+
+⚠ Complaints
+
+</a>
+
+</div>
+
+<div class="card">
+
+<a href="leave-request.html">
+
+📅 Leave Request
+
+</a>
+
+</div>
+
+<div class="card">
+
+<a href="visitor-management.html">
+
+👥 Visitor Management
+
+</a>
+
+</div>
+
+<div class="card">
+
+<a href="digital-gate-pass.html">
+
+🎫 Digital Gate Pass
+
+</a>
+
+</div>
+
+<div class="card">
+
+<a href="reports.html">
+
+📄 Reports
+
+</a>
+
+</div>
+
+<div class="card">
+
+<a href="ai-verification.html">
+
+🤖 AI Verification
+
+</a>
+
+</div>
+
+<div class="card">
+
+<a href="analytics.html">
+
+📊 Analytics Dashboard
+
+</a>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h2>
+
+About Hostel
+
+</h2>
+
+<p>
+
+Smart Hostel Management System helps
+students and wardens manage hostel
+activities digitally and efficiently.
+
+</p>
+
+</section>
+
+<footer>
+
+<h3>
+
+© 2026 Hostel Management System
+
+</h3>
+
+</footer>
+
+<script>
+
+const pages=[
+
+{
+name:"Student Registration",
+link:"student-registration.html"
+},
+
+{
+name:"Student Dashboard",
+link:"student-dashboard.html"
+},
+
+{
+name:"Room Allocation",
+link:"room-allocation.html"
+},
+
+{
+name:"Fee Management",
+link:"fee-management.html"
+},
+
+{
+name:"Complaints",
+link:"complaints.html"
+},
+
+{
+name:"Leave Request",
+link:"leave-request.html"
+},
+
+{
+name:"Visitor Management",
+link:"visitor-management.html"
+},
+
+{
+name:"Digital Gate Pass",
+link:"digital-gate-pass.html"
+},
+
+{
+name:"Reports",
+link:"reports.html"
+},
+
+{
+name:"AI Verification",
+link:"ai-verification.html"
+},
+
+{
+name:"Analytics Dashboard",
+link:"analytics.html"
+}
+
+];
+
+function searchPage(){
+
+let value=
+
+document
+.getElementById(
+"search"
+)
+.value
+.toLowerCase();
+
+let list=
+
+document
+.getElementById(
+"suggestions"
+);
+
+list.innerHTML="";
+
+if(value===""){
+
+return;
+
+}
+
+pages.forEach(p=>{
+
+if(
+
+p.name
+.toLowerCase()
+.includes(value)
+
+){
+
+list.innerHTML+=
+
+`
+
+<a
+
+href="${p.link}"
+
+class="suggest-item">
+
+${p.name}
+
+</a>
+
+`;
+
+}
+
+});
+
+}
+
+</script>
+
+</body>
+
+</html>
